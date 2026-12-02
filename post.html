@@ -1,268 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-root-prefix="./">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Loading article | Chenglin Pua's Blog</title>
-    <meta name="description" content="Read this article on Chenglin Pua's Blog.">
-    <meta name="robots" content="noindex, follow">
-    <link rel="canonical" href="https://puachenglin.github.io/chenglinpua-blog/">
-
-    <meta property="og:title" content="Chenglin Pua's Blog">
-    <meta property="og:description" content="Read articles from Chenglin Pua's Blog.">
-    <meta property="og:image" content="">
-    <meta property="og:url" content="https://chenglin-pua-blog.web.app/">
-    <meta property="og:type" content="article">
-
-    <script type="application/ld+json" id="structured-data">
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://chenglin-pua-blog.web.app/"
-      },
-      "headline": "Chenglin Pua's Blog",
-      "description": "Read articles from Chenglin Pua's Blog.",
-      "image": "",
-      "author": {
-        "@type": "Person",
-        "name": "Chenglin Pua"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Chenglin Pua's Blog"
-      },
-      "datePublished": ""
-    }
-    </script>
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .article-content p {
-            margin-bottom: 2rem;
-            text-align: justify;
-        }
-
-        .article-content p:first-of-type:not(:has(img))::first-letter,
-        .article-content p:first-of-type:has(img) + p::first-letter {
-            font-size: 4.5em;
-            font-weight: bold;
-            font-style: italic;
-            float: left;
-            line-height: 0.8;
-            margin-right: 0.1em;
-            margin-top: 0.05em;
-            color: #111827;
-        }
-
-        .subtitle-style {
-            font-weight: 700;
-            color: #1f2937;
-            text-align: left;
-            margin-top: 3rem;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading Essay | Chenglin’s Thoughts</title>
+  <meta name="description" content="Read bilingual essays in English and Chinese on Chenglin’s Thoughts.">
+  <meta name="author" content="Chenglin Pua">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="google-site-verification" content="OEK-KS9XBUCfptdbMEoN1zLP1DVzJAmG7GrEJr6MZkc">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://puachenglin.github.io/chenglinpua-blog/">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>(function(){try{var t=localStorage.getItem("blog-theme");var m=(t==="dark"||t==="night")?"dark":((t==="light"||t==="paper"||t==="sepia")?"light":(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));document.documentElement.setAttribute("data-theme",m);var s=parseFloat(localStorage.getItem("blog-font-scale"));if(!isNaN(s)&&s>=0.88&&s<=1.24)document.documentElement.style.setProperty("--reader-scale",String(s));}catch(e){}})();</script>
+  <link rel="stylesheet" href="./assets/blog.css">
+  <script src="./assets/blog.js" defer></script>
 </head>
-<body class="bg-gray-50 text-gray-800">
-    <header class="bg-white shadow-sm">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
-            <a href="./index.html" class="text-xl font-bold text-gray-900 hover:text-blue-600">&larr; Back to All Articles</a>
+<body data-page="dynamic-post">
+  <a class="skip-link" href="#article-main">Skip to essay</a>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress-bar"></div></div>
+
+  <header class="reader-header">
+    <div class="reader-bar">
+      <a class="back-link" href="./index.html">&larr; Essays</a>
+      <div id="reader-running-title" class="reader-running-title" aria-hidden="true"></div>
+      <div class="reader-tools">
+        <button type="button" class="panel-toggle-btn" data-panel-toggle aria-expanded="false" aria-controls="translation-panel" title="Toggle translation side panel (Alt+T)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+          <span id="panel-toggle-label">中文</span>
+        </button>
+        <div class="font-step-group" role="group" aria-label="Adjust font size">
+          <button type="button" data-font-step="down" title="Decrease font size">A&minus;</button>
+          <button type="button" data-font-step="up" title="Increase font size">A+</button>
         </div>
-    </header>
-
-    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div id="article-container">
-            <div id="loading-indicator" class="text-center py-20">
-                <p class="text-lg text-gray-600">Loading article content...</p>
-            </div>
+        <div class="theme-switch" role="group" aria-label="Color theme">
+          <button type="button" data-set-theme="light" aria-pressed="true" title="Light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg><span class="theme-label">Light</span></button>
+          <button type="button" data-set-theme="dark" aria-pressed="false" title="Dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span class="theme-label">Dark</span></button>
         </div>
-    </main>
+      </div>
+    </div>
+  </header>
 
-    <footer class="mt-16 py-8 bg-gray-800 text-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-             <p class="text-gray-400 text-sm">&copy; <span id="current-year"></span> Chenglin Pua. All Rights Reserved.</p>
+  <main id="article-main" class="reader-shell">
+    <div class="reader-workspace" id="reader-workspace">
+      <div class="primary-pane">
+        <div id="dynamic-article-root">
+          <div class="empty-search">Loading essay from Firebase…</div>
         </div>
-    </footer>
+      </div>
 
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-        import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-        import { getStorage, ref, getDownloadURL } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-storage.js";
-        import { marked } from "https://cdn.jsdelivr.net/npm/marked/lib/marked.esm.js";
+      <div class="split-resizer" role="separator" aria-orientation="vertical" aria-label="Drag to resize reading panes" tabindex="0" title="Drag to resize · Double-click to reset">
+        <div class="split-resizer-grip" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
 
-        const firebaseConfig = {
-          apiKey: "AIzaSyCZYc7e02iVgDio8lOvPkj0lgNbuN2q_kM",
-          authDomain: "chenglin-pua-blog.firebaseapp.com",
-          projectId: "chenglin-pua-blog",
-          storageBucket: "chenglin-pua-blog.firebasestorage.app",
-          messagingSenderId: "775858431734",
-          appId: "1:775858431734:web:dd49663c60087c3ba5eed7",
-          measurementId: "G-TC1DHDV12S"
-        };
+      <aside id="translation-panel" class="translation-panel" aria-label="Parallel translation side panel" aria-hidden="true">
+        <div class="panel-header">
+          <div class="panel-heading">
+            <span id="panel-lang-pill" class="panel-lang-pill">Translation</span>
+            <span id="panel-submeta" class="panel-submeta">Loading…</span>
+          </div>
+          <div class="panel-controls">
+            <button type="button" class="panel-mini-btn" data-sync-scroll aria-pressed="true" title="Toggle synchronized scroll">Sync</button>
+            <a id="panel-full-link" class="panel-mini-btn" href="./" hidden>Full View &#8599;</a>
+            <button type="button" class="panel-mini-btn close-btn" data-panel-close aria-label="Close side panel">&times;</button>
+          </div>
+        </div>
+        <div id="panel-scroll-body" class="panel-scroll">
+          <p class="byok-status">Detecting language…</p>
+        </div>
+        <div class="panel-footer">
+          <span>Shortcut: Alt+T to toggle &middot; Esc to close</span>
+          <span>Drag divider to resize</span>
+        </div>
+      </aside>
+    </div>
 
-        const app = initializeApp(firebaseConfig);
-        const db = getFirestore(app);
-        const storage = getStorage(app);
-        const SITE_BASE_PATH = '/chenglinpua-blog';
+    <button id="floating-lang-tab" type="button" class="floating-lang-tab" data-panel-toggle data-open-only title="Open translation side panel (Alt+T)">
+      中文
+    </button>
+    <div class="panel-backdrop" aria-hidden="true"></div>
+  </main>
 
-        function siteBasePath() {
-            const path = window.location.pathname;
-            return path === SITE_BASE_PATH || path.startsWith(`${SITE_BASE_PATH}/`) ? SITE_BASE_PATH : '';
-        }
-
-        function fallbackImageUrl() {
-            return `${siteBasePath()}/photo/fallback-cover.svg`;
-        }
-
-        function renderContent(htmlContent) {
-            return htmlContent.replace(/<a href="(https:\/\/www\.youtube\.com\/watch\?v=([a-zA-Z0-9_-]+))">.*<\/a>/g,
-                '<div class="aspect-video my-6"><iframe class="w-full h-full" src="https://www.youtube.com/embed/$2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
-            );
-        }
-
-        function styleSubtitles(container) {
-            const paragraphs = container.querySelectorAll('.article-content p');
-            paragraphs.forEach(p => {
-                const text = p.textContent.trim();
-                const wordCount = text.split(/\s+/).filter(word => word.length > 0).length;
-                if (wordCount > 0 && wordCount < 10) {
-                    p.classList.add('subtitle-style');
-                }
-            });
-        }
-
-        function getPostIdFromUrl() {
-            const params = new URLSearchParams(window.location.search);
-            const queryId = params.get('id');
-            if (queryId) return queryId;
-
-            const segments = window.location.pathname.split('/').filter(Boolean);
-            const postsIndex = segments.indexOf('posts');
-            if (postsIndex !== -1 && segments[postsIndex + 1]) {
-                return decodeURIComponent(segments[postsIndex + 1]);
-            }
-            return null;
-        }
-
-        function getCoverImageCandidate(post) {
-            return post.coverImageUrl || post.coverImage || post.coverUrl || post.imageUrl ||
-                post.image || post.thumbnailUrl || post.photoUrl || post.imagePath ||
-                post.coverImagePath || '';
-        }
-
-        async function resolveImageUrl(rawUrl) {
-            if (!rawUrl || !String(rawUrl).trim()) return '';
-
-            const raw = String(rawUrl).trim();
-            if (/^(https?:|data:|blob:)/i.test(raw)) return raw;
-
-            if (raw.startsWith('gs://')) {
-                try {
-                    return await getDownloadURL(ref(storage, raw));
-                } catch (error) {
-                    console.error('Unable to resolve gs:// cover image URL:', error);
-                    return '';
-                }
-            }
-
-            const localPath = raw.replace(/^\/+/, '');
-            try {
-                return await getDownloadURL(ref(storage, localPath));
-            } catch (error) {
-                return `${siteBasePath()}/${localPath}`;
-            }
-        }
-
-        function updateSeoTags({ title, description, imageUrl, canonicalUrl, publishDate }) {
-            document.title = `${title} | Chenglin Pua's Blog`;
-            document.querySelector('meta[name="description"]').setAttribute('content', description);
-            document.querySelector('meta[property="og:title"]').setAttribute('content', title);
-            document.querySelector('meta[property="og:description"]').setAttribute('content', description);
-            document.querySelector('meta[property="og:image"]').setAttribute('content', imageUrl || '');
-            document.querySelector('meta[property="og:url"]').setAttribute('content', canonicalUrl);
-            document.querySelector('link[rel="canonical"]').setAttribute('href', canonicalUrl);
-
-            const data = {
-                '@context': 'https://schema.org',
-                '@type': 'BlogPosting',
-                mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
-                headline: title,
-                description,
-                image: imageUrl || '',
-                author: { '@type': 'Person', name: 'Chenglin Pua' },
-                publisher: { '@type': 'Organization', name: "Chenglin Pua's Blog" },
-                datePublished: publishDate || ''
-            };
-            document.getElementById('structured-data').textContent = JSON.stringify(data);
-        }
-
-        async function fetchAndRenderArticle() {
-            const container = document.getElementById('article-container');
-            const loadingIndicator = document.getElementById('loading-indicator');
-            const postId = getPostIdFromUrl();
-
-            if (!postId) {
-                container.innerHTML = '<p class="text-center text-red-500">Article ID is missing. Please go back and select an article.</p>';
-                return;
-            }
-
-            try {
-                const docRef = doc(db, 'blog post', postId);
-                const docSnap = await getDoc(docRef);
-
-                if (!docSnap.exists()) {
-                    container.innerHTML = `<p class="text-center text-red-500">Sorry, we couldn't find an article with that ID.</p>`;
-                    return;
-                }
-
-                const post = docSnap.data();
-                const description = (post.description && post.description.trim())
-                    ? post.description
-                    : (post.content ? `${post.content.substring(0, 160)}...` : 'Read this article on Chenglin Pua\'s blog.');
-                const publishDate = post.publishDate?.toDate?.().toISOString?.() || '';
-                const readableDate = post.publishDate?.toDate?.().toLocaleDateString?.() || 'Date not available';
-                const canonicalUrl = `${window.location.origin}${siteBasePath()}/post.html?id=${encodeURIComponent(postId)}`;
-                const coverImageUrl = await resolveImageUrl(getCoverImageCandidate(post));
-
-                updateSeoTags({
-                    title: post.title || 'Untitled post',
-                    description,
-                    imageUrl: coverImageUrl,
-                    canonicalUrl,
-                    publishDate
-                });
-
-                const rawHtmlContent = marked.parse(post.content || '');
-                const finalHtmlContent = renderContent(rawHtmlContent);
-
-                container.innerHTML = `
-                    <article>
-                        ${coverImageUrl ? `<img src="${coverImageUrl}" alt="${post.title || 'Article cover'}" class="w-full h-96 object-cover rounded-lg mb-8" onerror="this.onerror=null;this.src='${fallbackImageUrl()}'"/>` : ''}
-                        <h1 class="text-5xl font-extrabold mb-4 text-gray-900">${post.title || 'Untitled post'}</h1>
-
-                        <div class="flex items-center space-x-6 mb-8">
-                            <p class="text-md text-gray-500">Published on ${readableDate}</p>
-                            ${post.newspaperUrl ? `<a href="${post.newspaperUrl}" target="_blank" class="text-md text-green-600 hover:text-green-800 font-semibold">View Original Publication &rarr;</a>` : ''}
-                        </div>
-
-                        ${description ? `<div class="mb-10 p-4 bg-gray-100 border-l-4 border-blue-500 rounded-r-lg"><p class="text-lg text-gray-700 italic"><strong class="font-semibold not-italic text-gray-900">Summary:</strong> ${description}</p></div>` : ''}
-                        <div class="prose prose-lg max-w-none article-content">${finalHtmlContent}</div>
-                    </article>
-                `;
-
-                styleSubtitles(container);
-            } catch (error) {
-                console.error('Error fetching article:', error);
-                container.innerHTML = `<p class="text-center text-red-500">Could not load the article. Please check the console.</p>`;
-            } finally {
-                loadingIndicator.style.display = 'none';
-            }
-        }
-
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-        fetchAndRenderArticle();
-    </script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-minimal">
+        <span>&copy; <span id="current-year">2026</span> Chenglin Pua &middot; <a href="./about/" style="color:inherit;">About</a></span>
+        <a href="./index.html" style="color:var(--ink-muted);text-decoration:none;">&larr; Essays</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "YgcPIkqjudw5aVHjUKqq",
+    "title": "The Strategic Significance and Challenges of Singapore’s Space Industry Development",
+    "description": "Singapore is strategically developing its space industry to enhance national security, overcome structural constraints like land and energy limits, drive high-value economic growth, and position itself in the expanding global space economy, despite facing challenges such as reliance on foreign launch capabilities and high technological barriers.",
+    "publishDate": "2026-02-16T16:00:00.562000+00:00",
+    "sourceLang": "en",
+    "targetLang": "zh",
+    "hasTranslation": true,
+    "translatedTitle": "新加坡航天产业发展的战略意义与挑战",
+    "coverUrl": "",
+    "newspaperUrl": "https://www.zaobao.com.sg/forum/views/story20260210-8411952",
+    "pinned": true
+  },
+  {
+    "id": "Dvtvk9lQtspj79z4hLZB",
+    "title": "The Advantages of the Malaysian Passport",
+    "description": "The Malaysian passport transcends visa-free perks, blending Muslim identity, Western ties, and neutrality to offer citizens hard-won global mobility.",
+    "publishDate": "2026-02-15T16:00:00.831000+00:00",
+    "sourceLang": "en",
+    "targetLang": "zh",
+    "hasTranslation": true,
+    "translatedTitle": "马来西亚护照的优势",
+    "coverUrl": "https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/malaysia_passport.jpg?alt=media&token=e79238a4-47f4-4d5b-ab48-d3c77df64866",
+    "newspaperUrl": "",
+    "pinned": true
+  },
+  {
+    "id": "bZlE4hKvfn3xiGHPxuVW",
+    "title": "The Prisoner’s Dilemma in the AI Arms Race",
+    "description": "The AI arms race among tech giants and nation-states resembles a prisoner’s dilemma in which individually rational acceleration—driven by competitive pressure, capital markets, and geopolitical rivalry—pushes the system toward excessive spending, unstable economics, and heightened systemic risk, even though collective restraint would produce better long-term outcomes.",
+    "publishDate": "2025-12-22T16:00:00.908000+00:00",
+    "sourceLang": "en",
+    "targetLang": "zh",
+    "hasTranslation": true,
+    "translatedTitle": "人工智能军备竞赛中的“囚徒困境”",
+    "coverUrl": "https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/dillemma.jpg?alt=media&token=e000e9b3-0802-4f1f-a0cf-d3293dda5c7e",
+    "newspaperUrl": "https://www.zaobao.com.sg/forum/views/story20251223-8001808",
+    "pinned": true
+  },
+  {
+    "id": "hxi92XxlCWLsPlMX32IB",
+    "title": "When Environmentalism Becomes a New Form of Extraction (Waste Colonialism)",
+    "description": "Under the guise of recycling, developed nations are exporting their toxic waste to developing countries, creating a new kind of “waste colonialism” that shifts environmental and health burdens southward; true sustainability, the article argues, requires global accountability where every nation takes responsibility for its own pollution rather than outsourcing it in the name of being green.",
+    "publishDate": "2025-11-30T16:00:00.952000+00:00",
+    "sourceLang": "en",
+    "targetLang": "zh",
+    "hasTranslation": true,
+    "translatedTitle": "当环保主义成为一种新型掠夺（废物殖民主义）",
+    "coverUrl": "https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/waste.jpg?alt=media&token=d3ceb38e-7cee-4d44-9330-c4e527caa302",
+    "newspaperUrl": "https://www.zaochenbao.com/news/opinion/202512/0158674.html",
+    "pinned": false
+  },
+  {
+    "id": "TjMJnYTCzbWXuqzGCRtx",
+    "title": "The Spreading Loneliness of the Technological Age",
+    "description": "In the hyperconnected digital era, technology has made communication easier but intimacy rarer, turning loneliness into a commodified and widespread social crisis.",
+    "publishDate": "2025-09-28T16:00:00.880000+00:00",
+    "sourceLang": "en",
+    "targetLang": "zh",
+    "hasTranslation": true,
+    "translatedTitle": "技术时代的蔓延性孤独",
+    "coverUrl": "",
+    "newspaperUrl": "https://www.zaobao.com.sg/forum/views/story20250929-7583764",
+    "pinned": false
+  },
+  {
+    "id": "lzVs5a4DbpZOOKT5Tyuv",
+    "title": "Digital Sweatshops in the AI Era",
+    "description": "Behind the dazzling breakthroughs of AI lies a global network of underpaid and often psychologically harmed data annotators and content moderators—digital “invisible workers” whose labor sustains the industry while profits and power concentrate among tech giants—revealing that today’s automation boom is less a triumph of machines than a new form of labor exploitation requiring urgent collective oversight and reform.",
+    "publishDate": "2025-09-18T16:00:00.627000+00:00",
+    "sourceLang": "en",
+    "targetLang": "zh",
+    "hasTranslation": true,
+    "translatedTitle": "人工智能时代的数字血汗工厂",
+    "coverUrl": "",
+    "newspaperUrl": "https://www.zaochenbao.com/news/opinion/202509/1952640.html",
+    "pinned": false
+  },
+  {
+    "id": "waYMjA6OW3U6oE0QumLq",
+    "title": "Challenges of Malaysia semiconductor industry",
+    "description": "Malaysia’s semiconductor industry is gaining strategic importance in the global tech rivalry, but to move beyond its current role in assembly and testing, it must address talent drain, structural imbalances, infrastructure weaknesses, and rising geopolitical risks.",
+    "publishDate": "2024-06-13T16:00:00.848000+00:00",
+    "sourceLang": "en",
+    "targetLang": "zh",
+    "hasTranslation": true,
+    "translatedTitle": "马来西亚半导体产业面临的挑战",
+    "coverUrl": "",
+    "newspaperUrl": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=45&pid=785484",
+    "pinned": false
+  }
+]

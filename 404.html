@@ -1,27 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-root-prefix="/chenglinpua-blog/">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecting | Chenglin Pua's Blog</title>
-    <meta name="robots" content="noindex">
-    <script>
-        (function () {
-            var basePath = '/chenglinpua-blog';
-            var segments = window.location.pathname.split('/').filter(Boolean);
-            var postsIndex = segments.indexOf('posts');
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | Chenglin’s Thoughts</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var basePath = '/chenglinpua-blog';
+      var path = window.location.pathname || '';
+      var prefix = (path === basePath || path.indexOf(basePath + '/') === 0) ? basePath : '';
+      var segments = path.split('/').filter(Boolean);
+      var postsIndex = segments.indexOf('posts');
 
-            if (postsIndex !== -1 && segments[postsIndex + 1]) {
-                var postId = segments[postsIndex + 1];
-                window.location.replace(basePath + '/post.html?id=' + encodeURIComponent(decodeURIComponent(postId)));
-                return;
-            }
-
-            window.location.replace(basePath + '/');
-        }());
-    </script>
+      // If someone opens a newly published /posts/<id> URL before static sync runs,
+      // route seamlessly to the live Firebase reader at post.html?id=<id>.
+      if (postsIndex !== -1 && segments[postsIndex + 1]) {
+        var postId = segments[postsIndex + 1];
+        window.location.replace(prefix + '/post.html?id=' + encodeURIComponent(decodeURIComponent(postId)));
+        return;
+      }
+    }());
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/chenglinpua-blog/assets/favicon.svg">
+  <link rel="stylesheet" href="/chenglinpua-blog/assets/blog.css">
 </head>
 <body>
-    <p>Redirecting...</p>
+  <div class="journal-rule" aria-hidden="true"></div>
+  <main class="container" style="padding:5rem 0;max-width:640px;">
+    <span class="eyebrow">404 &middot; Not Found</span>
+    <h1 style="font-family:var(--font-serif);font-size:clamp(2rem,5vw,3rem);margin:1rem 0;">This page could not be found.</h1>
+    <p style="font-family:var(--font-serif);font-size:1.12rem;color:var(--ink-muted);margin-bottom:2rem;">
+      The essay may have moved, or the address may contain a typo.
+    </p>
+    <a class="panel-toggle-btn" href="/chenglinpua-blog/index.html" style="text-decoration:none;">&larr; Return to Chenglin’s Thoughts</a>
+  </main>
 </body>
 </html>

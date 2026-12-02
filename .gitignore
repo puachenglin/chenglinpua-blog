@@ -1,0 +1,13 @@
+# Local secrets (NEVER commit API keys!)
+.env
+.env.*
+!.env.example
+*.local.json
+settings.local.json
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.zip

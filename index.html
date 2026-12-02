@@ -1,234 +1,502 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-root-prefix="./">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chenglin Pua's blog</title>
-    <meta name="description" content="A platform for sharing reflections and insights—open to thoughtful dialogue and the exchange of ideas.">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <link rel="canonical" href="https://puachenglin.github.io/chenglinpua-blog/">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
-        body { font-family: 'Inter', sans-serif; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chenglin’s Thoughts | Essays by Chenglin Pua</title>
+  <meta name="description" content="Long-form essays and commentary by Chenglin Pua on artificial intelligence, semiconductors, science, geopolitics, and society — readable in English and Chinese.">
+  <meta name="author" content="Chenglin Pua">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="google-site-verification" content="OEK-KS9XBUCfptdbMEoN1zLP1DVzJAmG7GrEJr6MZkc">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://puachenglin.github.io/chenglinpua-blog/">
+  <link rel="sitemap" type="application/xml" href="https://puachenglin.github.io/chenglinpua-blog/sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>(function(){try{var t=localStorage.getItem("blog-theme");var m=(t==="dark"||t==="night")?"dark":((t==="light"||t==="paper"||t==="sepia")?"light":(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));document.documentElement.setAttribute("data-theme",m);var s=parseFloat(localStorage.getItem("blog-font-scale"));if(!isNaN(s)&&s>=0.88&&s<=1.24)document.documentElement.style.setProperty("--reader-scale",String(s));}catch(e){}})();</script>
+  <link rel="stylesheet" href="./assets/blog.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chenglin’s Thoughts">
+  <meta property="og:title" content="Chenglin’s Thoughts | Essays by Chenglin Pua">
+  <meta property="og:description" content="Long-form bilingual essays on artificial intelligence, semiconductors, science, and society.">
+  <meta property="og:url" content="https://puachenglin.github.io/chenglinpua-blog/">
+  <meta property="og:image" content="https://puachenglin.github.io/chenglinpua-blog/photo/fallback-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chenglin’s Thoughts | Essays by Chenglin Pua">
+  <meta name="twitter:description" content="Long-form bilingual essays on artificial intelligence, semiconductors, science, and society.">
+  <meta name="twitter:image" content="https://puachenglin.github.io/chenglinpua-blog/photo/fallback-cover.svg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua",
+      "name": "Chenglin Pua",
+      "alternateName": [
+        "Pua Chenglin",
+        "潘政麟"
+      ],
+      "url": "https://puachenglin.github.io/chenglinpua/",
+      "jobTitle": "PhD Candidate in Materials Science",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Tsinghua University"
+      },
+      "sameAs": [
+        "https://scholar.google.com/citations?user=OSv_Bm4AAAAJ&hl=en",
+        "https://www.researchgate.net/profile/Pua-Chenglin/",
+        "https://www.linkedin.com/in/leonard-pua-cheng-lin-38139418b/",
+        "https://www.youtube.com/@AtomiMuseum/",
+        "https://space.bilibili.com/3493105227533275/",
+        "https://github.com/puachenglin"
+      ]
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://puachenglin.github.io/chenglinpua-blog/#blog",
+      "url": "https://puachenglin.github.io/chenglinpua-blog/",
+      "name": "Chenglin’s Thoughts",
+      "description": "Bilingual essays by Chenglin Pua on artificial intelligence, semiconductors, science, geopolitics, and society.",
+      "inLanguage": [
+        "en",
+        "zh-Hans"
+      ],
+      "author": {
+        "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://puachenglin.github.io/chenglinpua-blog/#essays",
+      "name": "Essays on Chenglin’s Thoughts",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "BlogPosting",
+            "headline": "The Strategic Significance and Challenges of Singapore’s Space Industry Development",
+            "description": "Singapore is strategically developing its space industry to enhance national security, overcome structural constraints like land and energy limits, drive high-value economic growth, and position itself in the expanding global space economy, despite facing challenges such as reliance on foreign launch capabilities and high technological barriers.",
+            "url": "https://puachenglin.github.io/chenglinpua-blog/posts/YgcPIkqjudw5aVHjUKqq/",
+            "datePublished": "2026-02-16T16:00:00.562000+00:00",
+            "dateModified": "2026-02-17T03:44:04.682901+00:00",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "BlogPosting",
+            "headline": "The Advantages of the Malaysian Passport",
+            "description": "The Malaysian passport transcends visa-free perks, blending Muslim identity, Western ties, and neutrality to offer citizens hard-won global mobility.",
+            "url": "https://puachenglin.github.io/chenglinpua-blog/posts/Dvtvk9lQtspj79z4hLZB/",
+            "datePublished": "2026-02-15T16:00:00.831000+00:00",
+            "dateModified": "2026-02-22T09:00:31.855087+00:00",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+            },
+            "image": "https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/malaysia_passport.jpg?alt=media&token=e79238a4-47f4-4d5b-ab48-d3c77df64866"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "BlogPosting",
+            "headline": "The Prisoner’s Dilemma in the AI Arms Race",
+            "description": "The AI arms race among tech giants and nation-states resembles a prisoner’s dilemma in which individually rational acceleration—driven by competitive pressure, capital markets, and geopolitical rivalry—pushes the system toward excessive spending, unstable economics, and heightened systemic risk, even though collective restraint would produce better long-term outcomes.",
+            "url": "https://puachenglin.github.io/chenglinpua-blog/posts/bZlE4hKvfn3xiGHPxuVW/",
+            "datePublished": "2025-12-22T16:00:00.908000+00:00",
+            "dateModified": "2026-02-22T08:48:03.835349+00:00",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+            },
+            "image": "https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/dillemma.jpg?alt=media&token=e000e9b3-0802-4f1f-a0cf-d3293dda5c7e"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "BlogPosting",
+            "headline": "When Environmentalism Becomes a New Form of Extraction (Waste Colonialism)",
+            "description": "Under the guise of recycling, developed nations are exporting their toxic waste to developing countries, creating a new kind of “waste colonialism” that shifts environmental and health burdens southward; true sustainability, the article argues, requires global accountability where every nation takes responsibility for its own pollution rather than outsourcing it in the name of being green.",
+            "url": "https://puachenglin.github.io/chenglinpua-blog/posts/hxi92XxlCWLsPlMX32IB/",
+            "datePublished": "2025-11-30T16:00:00.952000+00:00",
+            "dateModified": "2026-02-17T04:40:10.366018+00:00",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+            },
+            "image": "https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/waste.jpg?alt=media&token=d3ceb38e-7cee-4d44-9330-c4e527caa302"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "BlogPosting",
+            "headline": "The Spreading Loneliness of the Technological Age",
+            "description": "In the hyperconnected digital era, technology has made communication easier but intimacy rarer, turning loneliness into a commodified and widespread social crisis.",
+            "url": "https://puachenglin.github.io/chenglinpua-blog/posts/TjMJnYTCzbWXuqzGCRtx/",
+            "datePublished": "2025-09-28T16:00:00.880000+00:00",
+            "dateModified": "2026-02-22T16:32:00.763393+00:00",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "BlogPosting",
+            "headline": "Digital Sweatshops in the AI Era",
+            "description": "Behind the dazzling breakthroughs of AI lies a global network of underpaid and often psychologically harmed data annotators and content moderators—digital “invisible workers” whose labor sustains the industry while profits and power concentrate among tech giants—revealing that today’s automation boom is less a triumph of machines than a new form of labor exploitation requiring urgent collective oversight and reform.",
+            "url": "https://puachenglin.github.io/chenglinpua-blog/posts/lzVs5a4DbpZOOKT5Tyuv/",
+            "datePublished": "2025-09-18T16:00:00.627000+00:00",
+            "dateModified": "2026-02-17T04:51:59.282726+00:00",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "BlogPosting",
+            "headline": "Challenges of Malaysia semiconductor industry",
+            "description": "Malaysia’s semiconductor industry is gaining strategic importance in the global tech rivalry, but to move beyond its current role in assembly and testing, it must address talent drain, structural imbalances, infrastructure weaknesses, and rising geopolitical risks.",
+            "url": "https://puachenglin.github.io/chenglinpua-blog/posts/waYMjA6OW3U6oE0QumLq/",
+            "datePublished": "2024-06-13T16:00:00.848000+00:00",
+            "dateModified": "2026-02-17T04:46:39.825146+00:00",
+            "inLanguage": "en",
+            "author": {
+              "@id": "https://puachenglin.github.io/chenglinpua/#chenglin-pua"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script src="./assets/blog.js" defer></script>
 </head>
-<body class="bg-gray-50 text-gray-800">
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to essays</a>
+  <div class="journal-rule" aria-hidden="true"></div>
 
-    <header class="bg-white shadow-sm sticky top-0 z-20">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <h1 class="text-3xl font-bold text-gray-900">Chenglin's Thoughts</h1>
-            <p class="text-gray-500 mt-1">A blog on science, technology, and personal reflections.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-seal" aria-hidden="true">CP</span>
+        <span class="brand-text">
+          <span class="brand-title">Chenglin’s Thoughts</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="./index.html" aria-current="page">Essays</a>
+        <a href="./about/">About</a>
+        <a href="https://puachenglin.github.io/chenglinpua/" target="_blank" rel="noopener noreferrer">Portfolio &#8599;</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-switch" role="group" aria-label="Color theme">
+          <button type="button" data-set-theme="light" aria-pressed="true" title="Light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg><span class="theme-label">Light</span></button>
+          <button type="button" data-set-theme="dark" aria-pressed="false" title="Dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span class="theme-label">Dark</span></button>
         </div>
-    </header>
+      </div>
+    </div>
+  </header>
 
-    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <section id="pinned-articles-section" class="mb-16">
-            <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-blue-500 pb-2 mb-8">Some Reads</h2>
-            <div id="pinned-articles-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="text-center text-gray-500 md:col-span-2 lg:col-span-3">Loading pinned articles...</div>
+  <main id="main">
+    <section class="masthead-hero">
+      <div class="container">
+        <div class="masthead-intro">
+          <h1>Chenglin’s <em>Thoughts</em></h1>
+          <p class="masthead-lead" data-i18n-en>
+            Personal essays on science, technology, and contemporary society.
+          </p>
+          <p class="masthead-lead" data-i18n-zh>
+            关于科学、技术与当代社会的随笔与评论。
+          </p>
+        </div>
+
+        <div class="masthead-controls">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <label class="sr-only" for="essay-search">Search essays</label>
+            <input id="essay-search" class="search-input" type="search" placeholder="Search essays…">
+            <button id="essay-search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
+          </div>
+          <div class="lang-segment" role="group" aria-label="Language">
+            <button type="button" class="is-active" data-browse-btn="en" aria-pressed="true">English</button>
+            <button type="button" data-browse-btn="zh" aria-pressed="false">中文</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="journal-section">
+      <div class="container">
+        <div class="section-bar">
+          <h2 data-i18n-en>Selected Reads</h2>
+          <h2 data-i18n-zh>精选文章</h2>
+        </div>
+        <div class="featured-spread">
+          <article class="featured-card is-lead has-media">
+            <a class="featured-media" href="./posts/Dvtvk9lQtspj79z4hLZB/"><img src="https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/malaysia_passport.jpg?alt=media&amp;token=e79238a4-47f4-4d5b-ab48-d3c77df64866" alt="The Advantages of the Malaysian Passport" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='./photo/fallback-cover.svg'"></a>
+            <div class="featured-body">
+              <div class="card-meta-row">
+                <span class="meta-inline">Feb 15, 2026 &middot; 3 min</span>
+              </div>
+              <h3 class="featured-title">
+                <a href="./posts/Dvtvk9lQtspj79z4hLZB/" data-i18n-en>The Advantages of the Malaysian Passport</a>
+                <a href="./posts/Dvtvk9lQtspj79z4hLZB/zh/" data-i18n-zh>马来西亚护照的优势</a>
+              </h3>
+              <p class="featured-excerpt" data-i18n-en>The Malaysian passport transcends visa-free perks, blending Muslim identity, Western ties, and neutrality to offer citizens hard-won global mobility.</p>
+              <p class="featured-excerpt" data-i18n-zh>马来西亚护照的价值超越了免签待遇，它融合了穆斯林身份、西方纽带与中立立场，为公民提供了来之不易的全球流动性。</p>
+              <div class="card-actions">
+                <a class="action-link" href="./posts/Dvtvk9lQtspj79z4hLZB/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/Dvtvk9lQtspj79z4hLZB/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+              </div>
             </div>
-        </section>
-
-        <div id="loading-indicator" class="text-center py-20">
-            <p class="text-lg text-gray-600">Loading articles...</p>
+          </article>
+          <div class="featured-stack">
+          <article class="featured-card is-compact is-text-only">
+            
+            <div class="featured-body">
+              <div class="card-meta-row">
+                <span class="meta-inline">Feb 16, 2026 &middot; 4 min &middot; Lianhe Zaobao</span>
+              </div>
+              <h3 class="featured-title">
+                <a href="./posts/YgcPIkqjudw5aVHjUKqq/" data-i18n-en>The Strategic Significance and Challenges of Singapore’s Space Industry Development</a>
+                <a href="./posts/YgcPIkqjudw5aVHjUKqq/zh/" data-i18n-zh>新加坡航天产业发展的战略意义与挑战</a>
+              </h3>
+              <p class="featured-excerpt" data-i18n-en>Singapore is strategically developing its space industry to enhance national security, overcome structural constraints like land and energy limits, drive high-value economic growth, and position itself in the expanding global space economy, despite facing challenges such as reliance on foreign launch capabilities and high technological barriers.</p>
+              <p class="featured-excerpt" data-i18n-zh>新加坡正战略性地发展其航天产业，以增强国家安全、克服土地和能源等结构性限制、推动高价值经济增长，并在不断扩大的全球太空经济中占据一席之地，尽管面临依赖外国发射能力和高技术壁垒等挑战。</p>
+              <div class="card-actions">
+                <a class="action-link" href="./posts/YgcPIkqjudw5aVHjUKqq/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/YgcPIkqjudw5aVHjUKqq/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+              </div>
+            </div>
+          </article>
+          <article class="featured-card is-compact has-media">
+            <a class="featured-media" href="./posts/bZlE4hKvfn3xiGHPxuVW/"><img src="https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/dillemma.jpg?alt=media&amp;token=e000e9b3-0802-4f1f-a0cf-d3293dda5c7e" alt="The Prisoner’s Dilemma in the AI Arms Race" decoding="async" onerror="this.onerror=null;this.src='./photo/fallback-cover.svg'"></a>
+            <div class="featured-body">
+              <div class="card-meta-row">
+                <span class="meta-inline">Dec 22, 2025 &middot; 5 min &middot; Lianhe Zaobao</span>
+              </div>
+              <h3 class="featured-title">
+                <a href="./posts/bZlE4hKvfn3xiGHPxuVW/" data-i18n-en>The Prisoner’s Dilemma in the AI Arms Race</a>
+                <a href="./posts/bZlE4hKvfn3xiGHPxuVW/zh/" data-i18n-zh>人工智能军备竞赛中的“囚徒困境”</a>
+              </h3>
+              <p class="featured-excerpt" data-i18n-en>The AI arms race among tech giants and nation-states resembles a prisoner’s dilemma in which individually rational acceleration—driven by competitive pressure, capital markets, and geopolitical rivalry—pushes the system toward excessive spending, unstable economics, and heightened systemic risk, even though collective restraint would produce better long-term outcomes.</p>
+              <p class="featured-excerpt" data-i18n-zh>科技巨头与民族国家之间的人工智能军备竞赛，宛如一场“囚徒困境”：在竞争压力、资本市场和地缘政治博弈的驱动下，个体理性的加速行为将系统推向过度支出、经济不稳定和系统性风险加剧的境地，尽管集体克制本可带来更优的长期结果。</p>
+              <div class="card-actions">
+                <a class="action-link" href="./posts/bZlE4hKvfn3xiGHPxuVW/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/bZlE4hKvfn3xiGHPxuVW/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+              </div>
+            </div>
+          </article>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div id="articles-list" class="space-y-12"></div>
-    </main>
-
-    <footer class="mt-16 py-8 bg-gray-800 text-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div id="social-links-container" class="flex justify-center items-center space-x-6 mb-4"></div>
-            <p class="text-gray-400 text-sm">&copy; <span id="current-year"></span> Chenglin Pua. All Rights Reserved.</p>
+    <section id="archive" class="journal-section">
+      <div class="container">
+        <div class="section-bar">
+          <h2 data-i18n-en>All Essays</h2>
+          <h2 data-i18n-zh>全部文章</h2>
+          <span id="archive-count" class="section-note">7 essays</span>
         </div>
-    </footer>
+        <div id="archive-list" class="archive-list">
+          <article class="archive-item" data-post-id="YgcPIkqjudw5aVHjUKqq" data-search="The Strategic Significance and Challenges of Singapore’s Space Industry Development Singapore is strategically developing its space industry to enhance national security, overcome structural constraints like land and energy limits, drive high-value economic growth, and position itself in the expanding global space economy, despite facing challenges such as reliance on foreign launch capabilities and high technological barriers. 新加坡航天产业发展的战略意义与挑战 新加坡正战略性地发展其航天产业，以增强国家安全、克服土地和能源等结构性限制、推动高价值经济增长，并在不断扩大的全球太空经济中占据一席之地，尽管面临依赖外国发射能力和高技术壁垒等挑战。 Lianhe Zaobao">
+            <div class="archive-date-col">
+              <time class="archive-date" datetime="2026-02-16T16:00:00.562000+00:00">Feb 16, 2026</time>
+              <span>4 min read</span>
+              <span class="meta-inline">Lianhe Zaobao</span>
+            </div>
+            <div class="archive-main">
+              <h3>
+                <a href="./posts/YgcPIkqjudw5aVHjUKqq/" data-i18n-en>The Strategic Significance and Challenges of Singapore’s Space Industry Development</a>
+                <a href="./posts/YgcPIkqjudw5aVHjUKqq/zh/" data-i18n-zh>新加坡航天产业发展的战略意义与挑战</a>
+              </h3>
+              <p class="archive-excerpt" data-i18n-en>Singapore is strategically developing its space industry to enhance national security, overcome structural constraints like land and energy limits, drive high-value economic growth, and position itself in the expanding global space economy, despite facing challenges such as reliance on foreign launch capabilities and high technological barriers.</p>
+              <p class="archive-excerpt" data-i18n-zh>新加坡正战略性地发展其航天产业，以增强国家安全、克服土地和能源等结构性限制、推动高价值经济增长，并在不断扩大的全球太空经济中占据一席之地，尽管面临依赖外国发射能力和高技术壁垒等挑战。</p>
+              <div class="archive-actions">
+                <a class="action-link" href="./posts/YgcPIkqjudw5aVHjUKqq/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/YgcPIkqjudw5aVHjUKqq/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+                <a class="action-link pub" href="https://www.zaobao.com.sg/forum/views/story20260210-8411952" target="_blank" rel="noopener noreferrer">Original Publication &#8599;</a>
+              </div>
+            </div>
+            
+          </article>
+          <article class="archive-item" data-post-id="Dvtvk9lQtspj79z4hLZB" data-search="The Advantages of the Malaysian Passport The Malaysian passport transcends visa-free perks, blending Muslim identity, Western ties, and neutrality to offer citizens hard-won global mobility. 马来西亚护照的优势 马来西亚护照的价值超越了免签待遇，它融合了穆斯林身份、西方纽带与中立立场，为公民提供了来之不易的全球流动性。">
+            <div class="archive-date-col">
+              <time class="archive-date" datetime="2026-02-15T16:00:00.831000+00:00">Feb 15, 2026</time>
+              <span>3 min read</span>
+              
+            </div>
+            <div class="archive-main">
+              <h3>
+                <a href="./posts/Dvtvk9lQtspj79z4hLZB/" data-i18n-en>The Advantages of the Malaysian Passport</a>
+                <a href="./posts/Dvtvk9lQtspj79z4hLZB/zh/" data-i18n-zh>马来西亚护照的优势</a>
+              </h3>
+              <p class="archive-excerpt" data-i18n-en>The Malaysian passport transcends visa-free perks, blending Muslim identity, Western ties, and neutrality to offer citizens hard-won global mobility.</p>
+              <p class="archive-excerpt" data-i18n-zh>马来西亚护照的价值超越了免签待遇，它融合了穆斯林身份、西方纽带与中立立场，为公民提供了来之不易的全球流动性。</p>
+              <div class="archive-actions">
+                <a class="action-link" href="./posts/Dvtvk9lQtspj79z4hLZB/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/Dvtvk9lQtspj79z4hLZB/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+                
+              </div>
+            </div>
+            <a class="archive-thumb" href="./posts/Dvtvk9lQtspj79z4hLZB/"><img src="https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/malaysia_passport.jpg?alt=media&amp;token=e79238a4-47f4-4d5b-ab48-d3c77df64866" alt="The Advantages of the Malaysian Passport" loading="lazy" onerror="this.onerror=null;this.src='./photo/fallback-cover.svg'"></a>
+          </article>
+          <article class="archive-item" data-post-id="bZlE4hKvfn3xiGHPxuVW" data-search="The Prisoner’s Dilemma in the AI Arms Race The AI arms race among tech giants and nation-states resembles a prisoner’s dilemma in which individually rational acceleration—driven by competitive pressure, capital markets, and geopolitical rivalry—pushes the system toward excessive spending, unstable economics, and heightened systemic risk, even though collective restraint would produce better long-term outcomes. 人工智能军备竞赛中的“囚徒困境” 科技巨头与民族国家之间的人工智能军备竞赛，宛如一场“囚徒困境”：在竞争压力、资本市场和地缘政治博弈的驱动下，个体理性的加速行为将系统推向过度支出、经济不稳定和系统性风险加剧的境地，尽管集体克制本可带来更优的长期结果。 Lianhe Zaobao">
+            <div class="archive-date-col">
+              <time class="archive-date" datetime="2025-12-22T16:00:00.908000+00:00">Dec 22, 2025</time>
+              <span>5 min read</span>
+              <span class="meta-inline">Lianhe Zaobao</span>
+            </div>
+            <div class="archive-main">
+              <h3>
+                <a href="./posts/bZlE4hKvfn3xiGHPxuVW/" data-i18n-en>The Prisoner’s Dilemma in the AI Arms Race</a>
+                <a href="./posts/bZlE4hKvfn3xiGHPxuVW/zh/" data-i18n-zh>人工智能军备竞赛中的“囚徒困境”</a>
+              </h3>
+              <p class="archive-excerpt" data-i18n-en>The AI arms race among tech giants and nation-states resembles a prisoner’s dilemma in which individually rational acceleration—driven by competitive pressure, capital markets, and geopolitical rivalry—pushes the system toward excessive spending, unstable economics, and heightened systemic risk, even though collective restraint would produce better long-term outcomes.</p>
+              <p class="archive-excerpt" data-i18n-zh>科技巨头与民族国家之间的人工智能军备竞赛，宛如一场“囚徒困境”：在竞争压力、资本市场和地缘政治博弈的驱动下，个体理性的加速行为将系统推向过度支出、经济不稳定和系统性风险加剧的境地，尽管集体克制本可带来更优的长期结果。</p>
+              <div class="archive-actions">
+                <a class="action-link" href="./posts/bZlE4hKvfn3xiGHPxuVW/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/bZlE4hKvfn3xiGHPxuVW/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+                <a class="action-link pub" href="https://www.zaobao.com.sg/forum/views/story20251223-8001808" target="_blank" rel="noopener noreferrer">Original Publication &#8599;</a>
+              </div>
+            </div>
+            <a class="archive-thumb" href="./posts/bZlE4hKvfn3xiGHPxuVW/"><img src="https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/dillemma.jpg?alt=media&amp;token=e000e9b3-0802-4f1f-a0cf-d3293dda5c7e" alt="The Prisoner’s Dilemma in the AI Arms Race" loading="lazy" onerror="this.onerror=null;this.src='./photo/fallback-cover.svg'"></a>
+          </article>
+          <article class="archive-item" data-post-id="hxi92XxlCWLsPlMX32IB" data-search="When Environmentalism Becomes a New Form of Extraction (Waste Colonialism) Under the guise of recycling, developed nations are exporting their toxic waste to developing countries, creating a new kind of “waste colonialism” that shifts environmental and health burdens southward; true sustainability, the article argues, requires global accountability where every nation takes responsibility for its own pollution rather than outsourcing it in the name of being green. 当环保主义成为一种新型掠夺（废物殖民主义） 在回收利用的幌子下，发达国家正将其有毒废物出口至发展中国家，制造出一种将环境与健康负担向南转移的新型“废物殖民主义”。文章指出，真正的可持续性要求全球问责，即每个国家都应对自身的污染负责，而不是以绿色之名将其外包。 Lianhe Zaobao">
+            <div class="archive-date-col">
+              <time class="archive-date" datetime="2025-11-30T16:00:00.952000+00:00">Nov 30, 2025</time>
+              <span>5 min read</span>
+              <span class="meta-inline">Lianhe Zaobao</span>
+            </div>
+            <div class="archive-main">
+              <h3>
+                <a href="./posts/hxi92XxlCWLsPlMX32IB/" data-i18n-en>When Environmentalism Becomes a New Form of Extraction (Waste Colonialism)</a>
+                <a href="./posts/hxi92XxlCWLsPlMX32IB/zh/" data-i18n-zh>当环保主义成为一种新型掠夺（废物殖民主义）</a>
+              </h3>
+              <p class="archive-excerpt" data-i18n-en>Under the guise of recycling, developed nations are exporting their toxic waste to developing countries, creating a new kind of “waste colonialism” that shifts environmental and health burdens southward; true sustainability, the article argues, requires global accountability where every nation takes responsibility for its own pollution rather than outsourcing it in the name of being green.</p>
+              <p class="archive-excerpt" data-i18n-zh>在回收利用的幌子下，发达国家正将其有毒废物出口至发展中国家，制造出一种将环境与健康负担向南转移的新型“废物殖民主义”。文章指出，真正的可持续性要求全球问责，即每个国家都应对自身的污染负责，而不是以绿色之名将其外包。</p>
+              <div class="archive-actions">
+                <a class="action-link" href="./posts/hxi92XxlCWLsPlMX32IB/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/hxi92XxlCWLsPlMX32IB/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+                <a class="action-link pub" href="https://www.zaochenbao.com/news/opinion/202512/0158674.html" target="_blank" rel="noopener noreferrer">Original Publication &#8599;</a>
+              </div>
+            </div>
+            <a class="archive-thumb" href="./posts/hxi92XxlCWLsPlMX32IB/"><img src="https://firebasestorage.googleapis.com/v0/b/chenglin-pua-blog.firebasestorage.app/o/waste.jpg?alt=media&amp;token=d3ceb38e-7cee-4d44-9330-c4e527caa302" alt="When Environmentalism Becomes a New Form of Extraction (Waste Colonialism)" loading="lazy" onerror="this.onerror=null;this.src='./photo/fallback-cover.svg'"></a>
+          </article>
+          <article class="archive-item" data-post-id="TjMJnYTCzbWXuqzGCRtx" data-search="The Spreading Loneliness of the Technological Age In the hyperconnected digital era, technology has made communication easier but intimacy rarer, turning loneliness into a commodified and widespread social crisis. 技术时代的蔓延性孤独 在高度互联的数字时代，科技让沟通变得更容易，却让亲密关系变得稀缺，将孤独变成了一种商品化且广泛存在的社会危机。 Lianhe Zaobao">
+            <div class="archive-date-col">
+              <time class="archive-date" datetime="2025-09-28T16:00:00.880000+00:00">Sep 28, 2025</time>
+              <span>2 min read</span>
+              <span class="meta-inline">Lianhe Zaobao</span>
+            </div>
+            <div class="archive-main">
+              <h3>
+                <a href="./posts/TjMJnYTCzbWXuqzGCRtx/" data-i18n-en>The Spreading Loneliness of the Technological Age</a>
+                <a href="./posts/TjMJnYTCzbWXuqzGCRtx/zh/" data-i18n-zh>技术时代的蔓延性孤独</a>
+              </h3>
+              <p class="archive-excerpt" data-i18n-en>In the hyperconnected digital era, technology has made communication easier but intimacy rarer, turning loneliness into a commodified and widespread social crisis.</p>
+              <p class="archive-excerpt" data-i18n-zh>在高度互联的数字时代，科技让沟通变得更容易，却让亲密关系变得稀缺，将孤独变成了一种商品化且广泛存在的社会危机。</p>
+              <div class="archive-actions">
+                <a class="action-link" href="./posts/TjMJnYTCzbWXuqzGCRtx/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/TjMJnYTCzbWXuqzGCRtx/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+                <a class="action-link pub" href="https://www.zaobao.com.sg/forum/views/story20250929-7583764" target="_blank" rel="noopener noreferrer">Original Publication &#8599;</a>
+              </div>
+            </div>
+            
+          </article>
+          <article class="archive-item" data-post-id="lzVs5a4DbpZOOKT5Tyuv" data-search="Digital Sweatshops in the AI Era Behind the dazzling breakthroughs of AI lies a global network of underpaid and often psychologically harmed data annotators and content moderators—digital “invisible workers” whose labor sustains the industry while profits and power concentrate among tech giants—revealing that today’s automation boom is less a triumph of machines than a new form of labor exploitation requiring urgent collective oversight and reform. 人工智能时代的数字血汗工厂 在人工智能炫目突破的背后，是一个由低薪且常遭受心理伤害的数据标注员和内容审核员组成的全球网络——这些“隐形工人”的劳动支撑着整个行业，而利润与权力却集中在科技巨头手中。这揭示出，当下的自动化繁荣并非机器的胜利，而是一种亟需集体监督与改革的新形式劳动剥削。 Lianhe Zaobao">
+            <div class="archive-date-col">
+              <time class="archive-date" datetime="2025-09-18T16:00:00.627000+00:00">Sep 18, 2025</time>
+              <span>4 min read</span>
+              <span class="meta-inline">Lianhe Zaobao</span>
+            </div>
+            <div class="archive-main">
+              <h3>
+                <a href="./posts/lzVs5a4DbpZOOKT5Tyuv/" data-i18n-en>Digital Sweatshops in the AI Era</a>
+                <a href="./posts/lzVs5a4DbpZOOKT5Tyuv/zh/" data-i18n-zh>人工智能时代的数字血汗工厂</a>
+              </h3>
+              <p class="archive-excerpt" data-i18n-en>Behind the dazzling breakthroughs of AI lies a global network of underpaid and often psychologically harmed data annotators and content moderators—digital “invisible workers” whose labor sustains the industry while profits and power concentrate among tech giants—revealing that today’s automation boom is less a triumph of machines than a new form of labor exploitation requiring urgent collective oversight and reform.</p>
+              <p class="archive-excerpt" data-i18n-zh>在人工智能炫目突破的背后，是一个由低薪且常遭受心理伤害的数据标注员和内容审核员组成的全球网络——这些“隐形工人”的劳动支撑着整个行业，而利润与权力却集中在科技巨头手中。这揭示出，当下的自动化繁荣并非机器的胜利，而是一种亟需集体监督与改革的新形式劳动剥削。</p>
+              <div class="archive-actions">
+                <a class="action-link" href="./posts/lzVs5a4DbpZOOKT5Tyuv/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/lzVs5a4DbpZOOKT5Tyuv/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+                <a class="action-link pub" href="https://www.zaochenbao.com/news/opinion/202509/1952640.html" target="_blank" rel="noopener noreferrer">Original Publication &#8599;</a>
+              </div>
+            </div>
+            
+          </article>
+          <article class="archive-item" data-post-id="waYMjA6OW3U6oE0QumLq" data-search="Challenges of Malaysia semiconductor industry Malaysia’s semiconductor industry is gaining strategic importance in the global tech rivalry, but to move beyond its current role in assembly and testing, it must address talent drain, structural imbalances, infrastructure weaknesses, and rising geopolitical risks. 马来西亚半导体产业面临的挑战 在全球科技博弈中，马来西亚半导体产业的战略地位日益凸显。然而，若要超越当前在封装与测试环节的角色，该国必须解决人才流失、结构性失衡、基础设施薄弱以及地缘政治风险上升等问题。 Taiwan Bureau of Foreign Trade">
+            <div class="archive-date-col">
+              <time class="archive-date" datetime="2024-06-13T16:00:00.848000+00:00">Jun 13, 2024</time>
+              <span>2 min read</span>
+              <span class="meta-inline">Taiwan Bureau of Foreign Trade</span>
+            </div>
+            <div class="archive-main">
+              <h3>
+                <a href="./posts/waYMjA6OW3U6oE0QumLq/" data-i18n-en>Challenges of Malaysia semiconductor industry</a>
+                <a href="./posts/waYMjA6OW3U6oE0QumLq/zh/" data-i18n-zh>马来西亚半导体产业面临的挑战</a>
+              </h3>
+              <p class="archive-excerpt" data-i18n-en>Malaysia’s semiconductor industry is gaining strategic importance in the global tech rivalry, but to move beyond its current role in assembly and testing, it must address talent drain, structural imbalances, infrastructure weaknesses, and rising geopolitical risks.</p>
+              <p class="archive-excerpt" data-i18n-zh>在全球科技博弈中，马来西亚半导体产业的战略地位日益凸显。然而，若要超越当前在封装与测试环节的角色，该国必须解决人才流失、结构性失衡、基础设施薄弱以及地缘政治风险上升等问题。</p>
+              <div class="archive-actions">
+                <a class="action-link" href="./posts/waYMjA6OW3U6oE0QumLq/" data-i18n-en>Read &rarr;</a>
+                <a class="action-link" href="./posts/waYMjA6OW3U6oE0QumLq/zh/" data-i18n-zh>阅读全文 &rarr;</a>
+                <a class="action-link pub" href="https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=45&amp;pid=785484" target="_blank" rel="noopener noreferrer">Original Publication &#8599;</a>
+              </div>
+            </div>
+            
+          </article>
+        </div>
+        <div id="archive-empty" class="empty-search" hidden>
+          No essays match your search query.
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-        import { getFirestore, collection, query, orderBy, onSnapshot, doc, getDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-        import { getStorage, ref, getDownloadURL } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-storage.js";
-
-        const firebaseConfig = {
-          apiKey: "AIzaSyCZYc7e02iVgDio8lOvPkj0lgNbuN2q_kM",
-          authDomain: "chenglin-pua-blog.firebaseapp.com",
-          projectId: "chenglin-pua-blog",
-          storageBucket: "chenglin-pua-blog.firebasestorage.app",
-          messagingSenderId: "775858431734",
-          appId: "1:775858431734:web:dd49663c60087c3ba5eed7",
-          measurementId: "G-TC1DHDV12S"
-        };
-
-        const app = initializeApp(firebaseConfig);
-        const db = getFirestore(app);
-        const storage = getStorage(app);
-        const SITE_BASE_PATH = '/chenglinpua-blog';
-
-        function siteBasePath() {
-            const path = window.location.pathname;
-            return path === SITE_BASE_PATH || path.startsWith(`${SITE_BASE_PATH}/`) ? SITE_BASE_PATH : '';
-        }
-
-        function fallbackImageUrl() {
-            return `${siteBasePath()}/photo/fallback-cover.svg`;
-        }
-
-        const socialLinks = [
-            { name: "LinkedIn", url: "https://www.linkedin.com/in/leonard-pua-cheng-lin-38139418b/" },
-            { name: "ResearchGate", url: "https://www.researchgate.net/profile/Pua-Chenglin/" },
-            { name: "Google Scholar", url: "https://scholar.google.com/citations?user=OSv_Bm4AAAAJ&hl=en/" },
-            { name: "YouTube", url: "https://www.youtube.com/@AtomiMuseum/" },
-            { name: "BiliBili", url: "https://space.bilibili.com/3493105227533275/" },
-        ];
-
-        function buildPostUrl(postId) {
-            return `${siteBasePath()}/post.html?id=${encodeURIComponent(postId)}`;
-        }
-
-        function getCoverImageCandidate(post) {
-            return post.coverImageUrl || post.coverImage || post.coverUrl || post.imageUrl ||
-                post.image || post.thumbnailUrl || post.photoUrl || post.imagePath ||
-                post.coverImagePath || '';
-        }
-
-        function buildExcerpt(post) {
-            if (post.description && post.description.trim()) return post.description;
-            if (post.content && post.content.trim()) return `${post.content.substring(0, 150)}...`;
-            return 'Read this article on Chenglin Pua\'s blog.';
-        }
-
-        async function resolveImageUrl(rawUrl) {
-            if (!rawUrl || !String(rawUrl).trim()) return fallbackImageUrl();
-
-            const raw = String(rawUrl).trim();
-            if (/^(https?:|data:|blob:)/i.test(raw)) return raw;
-
-            if (raw.startsWith('gs://')) {
-                try {
-                    return await getDownloadURL(ref(storage, raw));
-                } catch (error) {
-                    console.error('Unable to resolve gs:// cover image URL:', error);
-                    return fallbackImageUrl();
-                }
-            }
-
-            const localPath = raw.replace(/^\/+/, '');
-            try {
-                return await getDownloadURL(ref(storage, localPath));
-            } catch (error) {
-                return `${siteBasePath()}/${localPath}`;
-            }
-        }
-
-        function imageTag(src, alt, className) {
-            const safeAlt = String(alt || '').replace(/"/g, '&quot;');
-            return `<img src="${src}" alt="${safeAlt}" class="${className}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackImageUrl()}'">`;
-        }
-
-        function renderSocialLinks() {
-            const container = document.getElementById('social-links-container');
-            container.innerHTML = socialLinks.map(link =>
-                `<a href="${link.url}" target="_blank" class="text-gray-300 hover:text-white transition">${link.name}</a>`
-            ).join('<span class="text-gray-500">|</span>');
-        }
-
-        async function fetchAndRenderPinnedArticles() {
-            const container = document.getElementById('pinned-articles-container');
-            if (!container) return;
-
-            const pinnedArticleIds = [
-                'Dvtvk9lQtspj79z4hLZB',
-                'YgcPIkqjudw5aVHjUKqq',
-                'bZlE4hKvfn3xiGHPxuVW'
-            ];
-
-            try {
-                const docSnapshots = await Promise.all(pinnedArticleIds.map(id => getDoc(doc(db, 'blog post', id))));
-                const renderedCards = await Promise.all(docSnapshots.map(async (docSnap) => {
-                    if (!docSnap.exists()) return '';
-
-                    const post = docSnap.data();
-                    const postUrl = buildPostUrl(docSnap.id);
-                    const descriptionText = buildExcerpt(post);
-                    const coverImageUrl = await resolveImageUrl(getCoverImageCandidate(post));
-
-                    return `
-                        <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-1 transition-transform duration-300 relative">
-                            <div class="absolute top-3 right-3 z-10 bg-white/50 backdrop-blur-sm rounded-full p-1">
-                               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6 text-red-600 transform -rotate-45">
-                                    <path fill-rule="evenodd" d="M11.53 2.47a.75.75 0 011.06 0l.97 1.023a.75.75 0 001.06 0l2.122-2.122a.75.75 0 011.06 1.06l-2.122 2.122a.75.75 0 000 1.06l1.023.97a.75.75 0 010 1.06l-6.06 6.06a.75.75 0 01-1.06 0l-6.06-6.06a.75.75 0 010-1.06l1.023-.97a.75.75 0 000-1.06L3.47 3.53a.75.75 0 011.06-1.06l2.122 2.122a.75.75 0 001.06 0l.97-1.023z" clip-rule="evenodd" />
-                                    <path d="M10.72 9.72a.75.75 0 011.06 0l2.25 2.25a.75.75 0 01-1.06 1.06l-2.25-2.25a.75.75 0 010-1.06z" />
-                                </svg>
-                            </div>
-                            <a href="${postUrl}">
-                                ${imageTag(coverImageUrl, post.title || 'Pinned article cover', 'w-full h-40 object-cover bg-gray-100')}
-                            </a>
-                            <div class="p-4">
-                                <h3 class="font-bold text-lg mb-2 h-14 overflow-hidden">
-                                    <a href="${postUrl}" class="text-gray-900 hover:text-blue-600 transition">${post.title || 'Untitled post'}</a>
-                                </h3>
-                                <p class="text-gray-600 text-sm leading-relaxed h-20 overflow-hidden">${descriptionText}</p>
-                            </div>
-                        </div>
-                    `;
-                }));
-
-                container.innerHTML = renderedCards.join('') || '<p class="text-center text-gray-500 col-span-3">No pinned articles available.</p>';
-            } catch (error) {
-                console.error('Error fetching pinned articles:', error);
-                container.innerHTML = '<p class="text-center text-red-500 col-span-3">Could not load pinned articles.</p>';
-            }
-        }
-
-        function fetchAndRenderArticles() {
-            const articlesList = document.getElementById('articles-list');
-            const loadingIndicator = document.getElementById('loading-indicator');
-            const postsQuery = query(collection(db, 'blog post'), orderBy('publishDate', 'desc'));
-
-            onSnapshot(postsQuery, (querySnapshot) => {
-                loadingIndicator.style.display = 'none';
-                if (querySnapshot.empty) {
-                    articlesList.innerHTML = '<p class="text-center text-gray-500">No articles have been posted yet. Check back soon!</p>';
-                    return;
-                }
-
-                const articlesHtml = querySnapshot.docs.map(docSnapshot => {
-                    const post = docSnapshot.data();
-                    const postUrl = buildPostUrl(docSnapshot.id);
-                    const descriptionText = buildExcerpt(post);
-                    const publishDate = post.publishDate ? post.publishDate.toDate().toLocaleDateString() : 'Date not available';
-
-                    return `
-                        <article>
-                            <h2 class="text-3xl font-bold mb-2">
-                                <a href="${postUrl}" class="text-gray-900 hover:text-blue-600 transition">${post.title || 'Untitled post'}</a>
-                            </h2>
-                            <p class="text-sm text-gray-500 mb-4">Published on ${publishDate}</p>
-                            <p class="text-gray-600 leading-relaxed">${descriptionText}</p>
-                            <div class="mt-4 flex items-center space-x-6">
-                                <a href="${postUrl}" class="text-blue-600 hover:text-blue-800 font-semibold">Read More &rarr;</a>
-                                ${post.newspaperUrl ? `<a href="${post.newspaperUrl}" target="_blank" class="text-green-600 hover:text-green-800 font-semibold">View Publication &rarr;</a>` : ''}
-                            </div>
-                        </article>
-                    `;
-                }).join('');
-
-                articlesList.innerHTML = `${articlesHtml}
-                    <div class="text-center pt-8">
-                        <p class="text-gray-500 italic">More coming soon...</p>
-                    </div>
-                `;
-            }, (error) => {
-                console.error('Error fetching articles:', error);
-                articlesList.innerHTML = '<p class="text-center text-red-500">Could not load articles. Please check the console for errors.</p>';
-                loadingIndicator.style.display = 'none';
-            });
-        }
-
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-        renderSocialLinks();
-        fetchAndRenderPinnedArticles();
-        fetchAndRenderArticles();
-    </script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-minimal">
+        <span>&copy; <span id="current-year">2026</span> Chenglin Pua &middot; <a href="./about/" style="color:inherit;">About</a></span>
+        <div class="footer-links">
+          <a href="https://puachenglin.github.io/chenglinpua/" target="_blank" rel="noopener noreferrer">Portfolio &#8599;</a>
+          <a href="https://scholar.google.com/citations?user=OSv_Bm4AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar &#8599;</a>
+          <a href="https://www.researchgate.net/profile/Pua-Chenglin/" target="_blank" rel="noopener noreferrer">ResearchGate &#8599;</a>
+          <a href="https://www.linkedin.com/in/leonard-pua-cheng-lin-38139418b/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+          <a href="https://www.youtube.com/@AtomiMuseum/" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a>
+          <a href="https://space.bilibili.com/3493105227533275/" target="_blank" rel="noopener noreferrer">BiliBili &#8599;</a>
+          <a href="https://github.com/puachenglin" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

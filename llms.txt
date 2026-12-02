@@ -1,0 +1,23 @@
+# Chenglin's Thoughts — Bilingual Personal Blog of Chenglin Pua
+
+> Site: https://puachenglin.github.io/chenglinpua-blog/
+> Main Portfolio: https://puachenglin.github.io/chenglinpua/
+> Author: Chenglin Pua (潘政麟), Malaysian Materials Science PhD candidate at Tsinghua University.
+> Topics: Artificial intelligence, semiconductors, space industry, environmental policy, technology & society.
+
+## Published Essays
+
+- [The Strategic Significance and Challenges of Singapore’s Space Industry Development](https://puachenglin.github.io/chenglinpua-blog/posts/YgcPIkqjudw5aVHjUKqq/) (2026-02-16) — Singapore is strategically developing its space industry to enhance national security, overcome structural constraints like land and energy limits, drive high-value economic growth, and position itself in the expanding global space economy, despite facing challenges such as reliance on foreign launch capabilities and high technological barriers.
+  - Parallel (ZH): [新加坡航天产业发展的战略意义与挑战](https://puachenglin.github.io/chenglinpua-blog/posts/YgcPIkqjudw5aVHjUKqq/zh/)
+- [The Advantages of the Malaysian Passport](https://puachenglin.github.io/chenglinpua-blog/posts/Dvtvk9lQtspj79z4hLZB/) (2026-02-15) — The Malaysian passport transcends visa-free perks, blending Muslim identity, Western ties, and neutrality to offer citizens hard-won global mobility.
+  - Parallel (ZH): [马来西亚护照的优势](https://puachenglin.github.io/chenglinpua-blog/posts/Dvtvk9lQtspj79z4hLZB/zh/)
+- [The Prisoner’s Dilemma in the AI Arms Race](https://puachenglin.github.io/chenglinpua-blog/posts/bZlE4hKvfn3xiGHPxuVW/) (2025-12-22) — The AI arms race among tech giants and nation-states resembles a prisoner’s dilemma in which individually rational acceleration—driven by competitive pressure, capital markets, and geopolitical rivalry—pushes the system toward excessive spending, unstable economics, and heightened systemic risk, even though collective restraint would produce better long-term outcomes.
+  - Parallel (ZH): [人工智能军备竞赛中的“囚徒困境”](https://puachenglin.github.io/chenglinpua-blog/posts/bZlE4hKvfn3xiGHPxuVW/zh/)
+- [When Environmentalism Becomes a New Form of Extraction (Waste Colonialism)](https://puachenglin.github.io/chenglinpua-blog/posts/hxi92XxlCWLsPlMX32IB/) (2025-11-30) — Under the guise of recycling, developed nations are exporting their toxic waste to developing countries, creating a new kind of “waste colonialism” that shifts environmental and health burdens southward; true sustainability, the article argues, requires global accountability where every nation takes responsibility for its own pollution rather than outsourcing it in the name of being green.
+  - Parallel (ZH): [当环保主义成为一种新型掠夺（废物殖民主义）](https://puachenglin.github.io/chenglinpua-blog/posts/hxi92XxlCWLsPlMX32IB/zh/)
+- [The Spreading Loneliness of the Technological Age](https://puachenglin.github.io/chenglinpua-blog/posts/TjMJnYTCzbWXuqzGCRtx/) (2025-09-28) — In the hyperconnected digital era, technology has made communication easier but intimacy rarer, turning loneliness into a commodified and widespread social crisis.
+  - Parallel (ZH): [技术时代的蔓延性孤独](https://puachenglin.github.io/chenglinpua-blog/posts/TjMJnYTCzbWXuqzGCRtx/zh/)
+- [Digital Sweatshops in the AI Era](https://puachenglin.github.io/chenglinpua-blog/posts/lzVs5a4DbpZOOKT5Tyuv/) (2025-09-18) — Behind the dazzling breakthroughs of AI lies a global network of underpaid and often psychologically harmed data annotators and content moderators—digital “invisible workers” whose labor sustains the industry while profits and power concentrate among tech giants—revealing that today’s automation boom is less a triumph of machines than a new form of labor exploitation requiring urgent collective oversight and reform.
+  - Parallel (ZH): [人工智能时代的数字血汗工厂](https://puachenglin.github.io/chenglinpua-blog/posts/lzVs5a4DbpZOOKT5Tyuv/zh/)
+- [Challenges of Malaysia semiconductor industry](https://puachenglin.github.io/chenglinpua-blog/posts/waYMjA6OW3U6oE0QumLq/) (2024-06-13) — Malaysia’s semiconductor industry is gaining strategic importance in the global tech rivalry, but to move beyond its current role in assembly and testing, it must address talent drain, structural imbalances, infrastructure weaknesses, and rising geopolitical risks.
+  - Parallel (ZH): [马来西亚半导体产业面临的挑战](https://puachenglin.github.io/chenglinpua-blog/posts/waYMjA6OW3U6oE0QumLq/zh/)

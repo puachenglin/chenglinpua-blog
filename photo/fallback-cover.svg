@@ -1,15 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
-  <title id="title">Chenglin's Thoughts</title>
-  <desc id="desc">Fallback cover image for Chenglin Pua's blog.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Chenglin’s Thoughts — Chenglin Pua</title>
+  <desc id="desc">Cover graphic for Chenglin Pua’s personal blog.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
-      <stop offset="0" stop-color="#dbeafe"/>
-      <stop offset="1" stop-color="#f8fafc"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09111F"/>
+      <stop offset="58%" stop-color="#0F243D"/>
+      <stop offset="100%" stop-color="#0D3B47"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="85%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="14%" cy="86%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="420" fill="url(#bg)"/>
-  <rect x="54" y="54" width="692" height="312" rx="24" fill="#ffffff" opacity="0.78"/>
-  <path d="M174 272h452" stroke="#2563eb" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
-  <text x="400" y="190" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700" fill="#1f2937">Chenglin's Thoughts</text>
-  <text x="400" y="244" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" fill="#64748b">Science, technology, and reflections</text>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glowA)"/>
+  <rect width="1200" height="630" fill="url(#glowB)"/>
+  <rect x="48" y="48" width="1104" height="534" rx="22" fill="#0D1728" fill-opacity="0.72" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect x="112" y="168" width="76" height="4" rx="2" fill="url(#accentBar)"/>
+  <text x="112" y="295" font-family="Georgia, 'Times New Roman', serif" font-size="80" font-weight="600" fill="#F8FAFC">Chenglin’s Thoughts</text>
+  <text x="112" y="368" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#CBD5E1">Personal essays by Chenglin Pua</text>
+  <line x1="112" y1="454" x2="1088" y2="454" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="112" y="505" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" fill="#94A3B8">puachenglin.github.io/chenglinpua-blog</text>
 </svg>
