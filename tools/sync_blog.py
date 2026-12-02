@@ -843,6 +843,7 @@ def render_about_html(posts: list[dict[str, Any]], site_url: str) -> str:
   <meta name="google-site-verification" content="{GOOGLE_VERIFICATION_META}">
   <meta name="theme-color" content="#f8fafc">
   <link rel="canonical" href="{esc(canonical)}">
+  <link rel="sitemap" type="application/xml" href="{esc(site_url)}/sitemap.xml">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 {GOOGLE_FONTS_HTML}
   {ANTI_FLASH_SCRIPT}
@@ -1407,14 +1408,17 @@ def render_article_page(
     else:
         pager_cards.append("<div></div>")
 
-    # JSON-LD BlogPosting + BreadcrumbList
+    # JSON-LD BlogPosting + BreadcrumbList (with bilingual workTranslation linkage)
     blog_posting: dict[str, Any] = {
         "@type": "BlogPosting",
         "@id": f"{canonical_url}#article",
+        "url": canonical_url,
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical_url},
+        "isPartOf": {"@type": "Blog", "@id": f"{site_url}/#blog", "name": "Chenglin’s Thoughts", "url": f"{site_url}/"},
         "headline": main_title,
         "description": main_desc,
         "image": post["image_urls"] or [og_image],
+        "thumbnailUrl": og_image,
         "inLanguage": main_html_lang,
         "datePublished": post["publish_iso"],
         "dateModified": post["modified_iso"],
@@ -1431,6 +1435,12 @@ def render_article_page(
             "url": f"{site_url}/",
         },
     }
+    if has_tr:
+        alt_abs_url = f"{site_url}/posts/{quote(post['id'])}/" if is_translated_view else f"{site_url}/posts/{quote(post['id'])}/{tgt_lang}/"
+        if is_translated_view:
+            blog_posting["translationOfWork"] = {"@type": "BlogPosting", "@id": f"{alt_abs_url}#article", "url": alt_abs_url, "inLanguage": lang_html_code(src_lang, chinese_variant)}
+        else:
+            blog_posting["workTranslation"] = {"@type": "BlogPosting", "@id": f"{alt_abs_url}#article", "url": alt_abs_url, "inLanguage": lang_html_code(tgt_lang, chinese_variant)}
     if post["newspaper_url"]:
         blog_posting["sameAs"] = post["newspaper_url"]
 
@@ -1480,6 +1490,7 @@ def render_article_page(
   <meta name="google-site-verification" content="{GOOGLE_VERIFICATION_META}">
   <meta name="theme-color" content="#f8fafc">
   <link rel="canonical" href="{esc(canonical_url)}">
+  <link rel="sitemap" type="application/xml" href="{esc(site_url)}/sitemap.xml">
 {chr(10).join(hreflang_lines)}
   <link rel="icon" type="image/svg+xml" href="{root_prefix}assets/favicon.svg">
 {GOOGLE_FONTS_HTML}
@@ -1488,6 +1499,8 @@ def render_article_page(
 
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Chenglin’s Thoughts">
+  <meta property="og:locale" content="{'zh_CN' if main_lang == 'zh' else 'en_US'}">
+  {f'<meta property="og:locale:alternate" content="{"en_US" if main_lang == "zh" else "zh_CN"}">' if has_tr else ''}
   <meta property="og:title" content="{esc(main_title)}">
   <meta property="og:description" content="{esc(main_desc)}">
   <meta property="og:url" content="{esc(canonical_url)}">

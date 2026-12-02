@@ -1,6 +1,8 @@
-name: Sync Firebase Blog & Auto-Translate
+name: Sync Firebase Blog & Deploy GitHub Pages
 
 on:
+  push:
+    branches: [main]
   schedule:
     # Automatically check Firebase Firestore every 6 hours for new/edited essays
     - cron: '17 */6 * * *'
@@ -17,9 +19,11 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: sync-firebase-blog
+  group: pages-sync-deploy
   cancel-in-progress: false
 
 jobs:
@@ -49,14 +53,39 @@ jobs:
             python tools/sync_blog.py
           fi
 
-      - name: Commit updated pages, translations, and sitemap if changed
+      - name: Commit updated pages, translations, and sitemap back to main if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html about/ posts/ data/ sitemap.xml llms.txt robots.txt
           if git diff --cached --quiet; then
-            echo "No changes to commit."
+            echo "No repository changes to commit."
             exit 0
           fi
           git commit -m "chore(blog): sync Firebase essays, bilingual translations & SEO sitemap"
           git push
+
+      - name: Stage public static site for GitHub Pages
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp -r index.html post.html 404.html robots.txt sitemap.xml llms.txt google88b269c37bd992d0.html .nojekyll assets about posts data photo _site/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: sync-and-build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

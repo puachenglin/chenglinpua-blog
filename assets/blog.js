@@ -882,6 +882,13 @@
     }
 
     try {
+      // If a static pre-rendered SEO page already exists for this post ID, redirect seamlessly
+      const postsIndex = await fetch('./data/posts-index.json').then((r) => (r.ok ? r.json() : [])).catch(() => []);
+      if (Array.isArray(postsIndex) && postsIndex.some((entry) => entry && entry.id === postId)) {
+        window.location.replace(`./posts/${encodeURIComponent(postId)}/`);
+        return;
+      }
+
       const [post, translationsMap] = await Promise.all([
         fetchSingleFirestorePost(postId),
         fetch('./data/translations.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}))
@@ -903,9 +910,11 @@
       const description = (post.description || '').trim() ||
         String(post.content || '').replace(/!\[[^\]]*\]\([^)]+\)/g, '').replace(/\s+/g, ' ').trim().slice(0, 180) + '…';
 
-      // Update SEO meta tags dynamically
+      // Update SEO meta tags dynamically for brand-new unsynced Firebase posts
       document.documentElement.lang = sourceLang === 'zh' ? 'zh-Hans' : 'en';
       document.title = `${post.title || 'Essay'} | Chenglin’s Thoughts`;
+      const metaRobots = document.querySelector('meta[name="robots"]');
+      if (metaRobots) metaRobots.setAttribute('content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
       const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) metaDesc.setAttribute('content', description);
       const canonical = document.querySelector('link[rel="canonical"]');
